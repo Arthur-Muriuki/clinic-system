@@ -1,19 +1,19 @@
-Electronic Patient Management System (EPMS) — Prototype
+## Electronic Patient Management System (EPMS) — Prototype
 A lightweight, event-driven desktop application built using VB.Net and the .NET Framework inside Visual Studio. This project was developed as a functional prototype for CPP 2202 Assignment One to address the operational inefficiencies, data fragmentation, and security risks associated with manual, paper-based registration systems in outpatient healthcare clinics.
 
-Features
+## Features
 Digital Patient Registration: A clean Graphical User Interface (GUI) that allows clinic receptionists to input critical patient demographics (Patient ID, Full Name, and Phone Number) with built-in validation to prevent empty submissions.
 
 Instant Record Retrieval: A dynamic, real-time search module. By leveraging the TextChanged event handler, the system automatically filters the entire data grid letter-by-letter as the user types a name.
 
 In-Memory Data Persistence: Utilizes an internal DataTable structure seamlessly bound to a DataGridView UI component to instantly stage, display, and manage active records without system lag.
 
-Application Preview
+## Application Preview
 When the application is compiled and executed, data entries are saved and filtered instantly. Below is a snapshot of the operational interface showing active data persistence and the user interface layout:
 
 Note: The file Screenshot 2026-06-04 183339.png illustrates the live search bar and data grid components functioning together in the finalized prototype.
 
-Technologies Used
+## Technologies Used
 Language: Visual Basic .NET (VB.Net)
 
 Framework: .NET Framework (Windows Forms Application)
@@ -22,12 +22,12 @@ IDE: Visual Studio 2022 / 2019
 
 Data Architecture: ADO.NET DataTable & Data-Binding Engine
 
-How To Run the Project Locally
+## How To Run the Project Locally
 To open, inspect, and run this application on your machine, follow these steps:
 
 Prerequisites: Ensure you have Visual Studio installed with the .NET desktop development workload enabled.
 
-Clone the Repository:
+## Clone the Repository:
 
 git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY_NAME.git
 
